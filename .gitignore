@@ -1,0 +1,8 @@
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
+*.csv
+*.xlsx
+*.sav
+*.rds
